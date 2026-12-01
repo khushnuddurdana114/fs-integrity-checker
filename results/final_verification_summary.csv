@@ -1,0 +1,6 @@
+feature,level,n,accuracy,macro_f1,t_star,auc_eval,auc_verification
+F1,chunk,841,0.648,0.648,,,
+F1,company,17,0.765,0.757,0.52,0.969,0.861
+F2,chunk,480,0.971,0.946,,,
+F3,chunk,81,0.877,0.782,,,
+F4,chunk,480,0.977,0.97,,,

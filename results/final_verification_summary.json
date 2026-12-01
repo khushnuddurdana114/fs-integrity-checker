@@ -1,0 +1,40 @@
+[
+  {
+    "feature": "F1",
+    "level": "chunk",
+    "n": 841,
+    "accuracy": 0.648,
+    "macro_f1": 0.648
+  },
+  {
+    "feature": "F1",
+    "level": "company",
+    "n": 17,
+    "accuracy": 0.765,
+    "macro_f1": 0.757,
+    "t_star": 0.52,
+    "auc_eval": 0.969,
+    "auc_verification": 0.861
+  },
+  {
+    "feature": "F2",
+    "level": "chunk",
+    "n": 480,
+    "accuracy": 0.971,
+    "macro_f1": 0.946
+  },
+  {
+    "feature": "F3",
+    "level": "chunk",
+    "n": 81,
+    "accuracy": 0.877,
+    "macro_f1": 0.782
+  },
+  {
+    "feature": "F4",
+    "level": "chunk",
+    "n": 480,
+    "accuracy": 0.977,
+    "macro_f1": 0.97
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "duplicates_removed": 0,
+  "seed": 42,
+  "train": {
+    "companies": 119,
+    "fraud_companies": 60,
+    "chunks": 5772,
+    "fraud_chunks": 3539
+  },
+  "eval": {
+    "companies": 34,
+    "fraud_companies": 17,
+    "chunks": 1665,
+    "fraud_chunks": 1020
+  },
+  "verify": {
+    "companies": 17,
+    "fraud_companies": 8,
+    "chunks": 841,
+    "fraud_chunks": 480
+  }
+}
