@@ -1,0 +1,14 @@
+{
+  "bert_f2_severity_baseline": {
+    "acc": 0.9666666666666667,
+    "macro_f1": 0.9437742707279825,
+    "recalls": {
+      "Low": 0.982,
+      "Medium": 0.968,
+      "High": 0.856
+    },
+    "masked_f1": 0.4067267193527642,
+    "tfidf_f1": 0.7453285173135832,
+    "best_checkpoint": "/content/runs/bert_f2_severity_baseline/checkpoint-666"
+  }
+}

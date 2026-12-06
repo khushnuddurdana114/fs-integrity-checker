@@ -1,0 +1,24 @@
+{
+  "F1": {
+    "bert_f1_baseline": {
+      "chunk_acc": 0.7345345345345345,
+      "chunk_f1": 0.702151994638226,
+      "chunk_nonfraud_recall": 0.5224806201550387,
+      "chunk_fraud_recall": 0.8686274509803922,
+      "company_acc": 0.8235294117647058,
+      "nonfraud_recall": 0.6470588235294118,
+      "fraud_recall": 1.0,
+      "best_checkpoint": "/content/runs/bert_f1_baseline/checkpoint-361"
+    },
+    "bert_f1_fix1": {
+      "chunk_acc": 0.7093093093093094,
+      "chunk_f1": 0.6998882764784746,
+      "chunk_nonfraud_recall": 0.6868217054263566,
+      "chunk_fraud_recall": 0.7235294117647059,
+      "company_acc": 0.8529411764705882,
+      "nonfraud_recall": 0.8235294117647058,
+      "fraud_recall": 0.8823529411764706,
+      "best_checkpoint": "/content/runs/bert_f1_fix1/checkpoint-361"
+    }
+  }
+}

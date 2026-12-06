@@ -1,0 +1,68 @@
+[
+  {
+    "model": "F1 bert_f1_fix1",
+    "level": "chunk",
+    "n": 841,
+    "accuracy": 0.6694411414982164,
+    "macro_f1": 0.6691487796042204
+  },
+  {
+    "model": "F1 bert_f1_fix1",
+    "level": "company",
+    "n": 17,
+    "accuracy": 0.7058823529411765,
+    "macro_f1": 0.6640316205533596,
+    "t_star": 0.56,
+    "auc_eval": 0.958477508650519,
+    "auc_verification": 0.9027777777777778
+  },
+  {
+    "model": "F2 bert_f2_severity_baseline",
+    "level": "chunk",
+    "n": 480,
+    "accuracy": 0.9708333333333333,
+    "macro_f1": 0.9460841419020039
+  },
+  {
+    "model": "roberta_f3_fraud_fix",
+    "level": "fraud",
+    "n": 81,
+    "accuracy": 0.8395061728395061,
+    "macro_f1": 0.771290365247624
+  },
+  {
+    "model": "roberta_f3_combined",
+    "level": "fraud",
+    "n": 81,
+    "accuracy": 0.8395061728395061,
+    "macro_f1": 0.7267094017094017
+  },
+  {
+    "model": "roberta_f3_combined",
+    "level": "finer",
+    "n": 241,
+    "accuracy": 0.8962655601659751,
+    "macro_f1": 0.6472245078802457
+  },
+  {
+    "model": "roberta_f4_fraud_fix",
+    "level": "fraud",
+    "n": 480,
+    "accuracy": 0.93125,
+    "macro_f1": 0.8493061179187117
+  },
+  {
+    "model": "roberta_f4_combined",
+    "level": "fraud",
+    "n": 480,
+    "accuracy": 0.9791666666666666,
+    "macro_f1": 0.9713113775051588
+  },
+  {
+    "model": "roberta_f4_combined",
+    "level": "finer",
+    "n": 476,
+    "accuracy": 0.9642857142857143,
+    "macro_f1": 0.9675637909633495
+  }
+]

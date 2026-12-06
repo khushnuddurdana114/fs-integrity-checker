@@ -1,0 +1,10 @@
+model,level,n,accuracy,macro_f1,t_star,auc_eval,auc_verification
+F1 bert_f1_fix1,chunk,841,0.669,0.669,,,
+F1 bert_f1_fix1,company,17,0.706,0.664,0.56,0.958,0.903
+F2 bert_f2_severity_baseline,chunk,480,0.971,0.946,,,
+roberta_f3_fraud_fix,fraud,81,0.84,0.771,,,
+roberta_f3_combined,fraud,81,0.84,0.727,,,
+roberta_f3_combined,finer,241,0.896,0.647,,,
+roberta_f4_fraud_fix,fraud,480,0.931,0.849,,,
+roberta_f4_combined,fraud,480,0.979,0.971,,,
+roberta_f4_combined,finer,476,0.964,0.968,,,
