@@ -1,0 +1,9 @@
+transformers
+torch
+scipy
+scikit-learn
+pandas
+datasets
+matplotlib
+pyarrow
+huggingface_hub
